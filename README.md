@@ -15,7 +15,7 @@ skillconnect-capstone/
 ├── skillconnect-frontend/
 ├── course-service/       # port 8081
 ├── enrollment-service/   # port 8082
-├── auth-service/         # port 8083
+├── authentication and enrollment/         # port 8083
 ├── database/schema.sql
 ├── screenshots/
 └── README.md
